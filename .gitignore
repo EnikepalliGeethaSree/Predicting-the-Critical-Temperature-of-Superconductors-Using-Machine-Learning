@@ -1,0 +1,11 @@
+# Office lock files
+~$*
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Superseded by the *_updated versions
+ML_REPORT.docx
+ML_PRESENTATION.pptx
